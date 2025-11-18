@@ -1,0 +1,11 @@
+* text=auto
+
+# Shell scripts should use LF
+*.sh text eol=lf
+.docker/8.1/start-container text eol=lf
+
+# Windows scripts should use CRLF
+*.bat text eol=crlf
+
+# Composer
+composer.lock -diff
